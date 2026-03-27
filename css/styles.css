@@ -1,0 +1,325 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    position: relative;
+    margin: 0;
+}
+
+h1{
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 900;
+    font-size: 2.75rem;
+    line-height: 1.5;
+}
+
+h2{
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 2.1rem;
+    line-height: 1.5;
+}
+
+h3{
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 1.6rem;
+}
+
+p{
+    color: black;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+#nav-intro{
+    background-color: #E36414;
+}
+
+#nav-intro p{
+    color: #fff;
+}
+
+.container-fluid{
+    padding: 1.5% 10% 3%; 
+}
+
+/* Navigation Bar */
+.navbar{
+    /* top left and right bottom */
+    padding: 0 0 1.5rem;
+}
+
+.navbar-brand{
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.9rem;
+    font-weight: bold;
+}
+
+.nav-item{
+    padding: 0 10px;
+}
+
+.nav-link{
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+/* Profile image */
+.profile-img-col{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-img{
+    width: 40%;
+    max-width: 190px;
+    height: auto;
+    border-radius: 10%;
+    display: block;
+    margin: auto;
+}
+
+/* Title styles for screen width 1028px or less */
+@media(max-width: 1028px){
+
+    #nav-intro{
+        text-align: center;
+    }
+
+    .profile-img{
+        position: static;
+    }
+}
+
+.title{
+    margin-bottom: 2.2%;
+}
+
+/* Experience Seciton */
+
+#experience{
+    padding: 2.5% 7%;
+    text-align: center;
+    position: relative;
+    background-color: #FF9843;
+    color: #fff;
+}
+
+.left-center-list{
+    text-align: left;
+}
+
+.exp-list-heading{
+    color: black;
+    font-size: 1.2rem;
+}
+
+.exp-sub-list{
+    font-size: 1.02rem;
+}
+
+.experience-img{
+    width: 78%;
+    max-width: 320px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+@media(max-width: 990px){
+    .experience-img{
+        position: static;
+    }
+}
+
+/* Skill Section */
+#skill{
+    padding: 1.5% 5%;
+    background-color: #fff;
+    position: relative;
+    text-align: center;
+}
+
+.skill-box{
+    text-align: center;
+    margin-bottom: 0.25rem;
+    padding: 0.25rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} 
+
+.skill-icon{
+    width: 44%;
+    max-width: 78px;
+    height: 58px;
+    object-fit: contain;
+    object-position: center;
+    margin-bottom: 0.2rem;
+}
+
+.skill-box p{
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.15;
+}
+
+/* Project Section */
+#project{
+    text-align: center;
+    background-color: #FF9843; 
+    color: #fff;
+    padding: 1.5% 0;
+}
+
+.project-img{
+    width: 55%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 10%;
+    margin: 12px;
+}
+
+.carousel-item{
+    padding: 2% 7%;
+}
+
+.left-center-text{
+    text-align: left;
+}
+
+.github-button{
+    margin: 1.5%;
+}
+
+@media(max-width: 990px){
+
+    .left-center-text{
+        text-align: center;
+    }
+}
+
+/* In project slide to change the arraow color to #E36414; on hover */
+.carousel-control-prev:hover,
+.carousel-control-next:hover{
+    color: #E36414;
+}
+
+/* Course Session */
+#certification{
+    padding: 2.5% 5%;
+    text-align: center;
+}
+
+.course-img{
+    width: 68%;
+    max-width: 260px;
+    height: auto;
+}
+
+.course-row{
+    padding: 0.8% 5%;
+}
+
+.course-col{
+    padding: 1% 2%;
+}
+
+.down-bit{
+    position: absolute;
+    top: 10%;
+}
+
+@media(max-width: 1400px){
+    .down-bit{
+        position: static;
+    } 
+}
+
+
+/* Education Session */
+#education{
+    padding: 1.6% 3%;
+    text-align: center;
+    background-color: #FF9843;
+    color: #fff; 
+}
+
+.edu-row{
+    margin-right: 0px;
+    margin-left: 0px;
+    margin-bottom: 0.4rem;
+}
+
+.edu-col{
+    padding: 0.5% 1.2%;
+}
+
+.edu-img{
+    width: 34%;
+    max-width: 180px;
+    height: auto;
+    border-radius: 20%;
+}
+
+.edu-col .left-center-text{
+    margin-bottom: 0.3rem;
+}
+
+
+/* Contact Session */
+#contact{
+    padding: 1.4% 3.5%;
+    text-align: center; 
+}
+
+#contact .title{
+    font-size: 1.7rem;
+    margin-bottom: 1.2%;
+}
+
+.contact-icons{
+    padding: 0.5% 2%;
+}
+
+.contact-icon{
+    margin: auto 1.5%;
+    color: #FFBB64;
+}
+
+.contact-icon:hover{
+    color: #FF9843;
+}
+
+.rocket-icon{
+    color: #FF9843;
+}
+
+/* Footer Session  */
+#footer{
+    padding: 0.9% 3%;
+    text-align: center;
+    background-color:  #FF9843;
+}
+
+#footer p{
+    margin-bottom: 0;
+    padding: 1% 4%;
+}
+
+.footer-text{
+    font-size: 1.4rem;
+    line-height: 1;
+    color: #fff;
+}
+
+
+/* 
+>>> Orange color:
+1. #FF9843;
+2. #FFDD95;
+3. #FFBB64;
+4. #E36414;
+ */
